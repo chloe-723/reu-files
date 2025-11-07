@@ -1,0 +1,38 @@
+Mode            Resolved
+Object          $object
+Parallel        True
+Data            data/$data
+Convolve        1
+Binning         1
+Degrade         1
+Sampler         dynesty
+N_Steps         500000
+Star            6516.  1.86   600.000
+Location        $distance 184.46 -55.97
+Mass_Limits     0.5    500000.
+Tables          nir   lores
+Pressure        -4.0   2.5
+Streams         2
+Prior           Uniform
+Output          /nfs/turbo/lsa-mrmeyer/lsa-arthurad/samples   Short
+Opacities       /nfs/turbo/lsa-mrmeyer/lsa-arthurad/Opacities_0v10
+Parameter    MLE    Mu    Sigma    Min    Max    Lower    Higher
+Basic
+Rad       15.00      15.00        0.10        5.00       50.00        0.02        0.02
+Log(g)     $log_g
+Gases     h2
+$gas_table
+Lupu_alk  -6.00      -6.00        0.50      -12.00       -1.00        0.02        0.03
+crh       -9.00      -9.00        0.50      -12.00       -1.00        0.09        0.18
+Atm       piette
+$piette_profile
+Clouds    4
+Haze_expo       -2.00       -2.00        1.00      -10.00       10.00        0.84        1.54
+Haze_minP       -0.50       -0.50        0.50       -4.00        2.50        0.95        1.80
+Haze_thick       1.00        1.00        0.50        0.00        6.50        0.98        2.97
+Haze_tau         0.48        0.10        0.10       -3.00        2.00        6.83       33.98
+Haze_w0          0.66        0.66        0.10        0.00        0.999       0.22        0.00
+Cloud_Fraction   1.00        1.00        0.10        0.00        1.00        0.02        0.06
+End
+deltaL        0.00       -0.01        0.01      -10.00       10.00        0.00        0.00
+logf        -10.00      -10.00        0.10      -50.00        5.00        0.00        0.00
